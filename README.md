@@ -15,15 +15,7 @@ The vulnerability is caused by insufficient validation of imported language file
 
 ## Proof of Concept
 
-The accompanying video demonstrates the vulnerability in a controlled test environment, including the language file import process and verification of PHP code execution.
-
-## Vulnerability Details
-
-- Vulnerability Type: Unrestricted File Upload
-- CWE: CWE-434
-- Authentication Required: Yes
-- Required Privileges: Administrator
-- Impact: Remote Code Execution
+`python poc.py -u [URL] -username [USERNAME] -password [PASS] -c "whoami"`
 
 ## Responsible Disclosure
 
